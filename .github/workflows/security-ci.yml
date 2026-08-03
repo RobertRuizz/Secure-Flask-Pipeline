@@ -33,3 +33,5 @@ jobs:
 
       - name: Run Bandit security scan
         run: bandit -r app.py -ll
+      - name: Run Semgrep SAST scan
+        run: semgrep scan --config auto --error .

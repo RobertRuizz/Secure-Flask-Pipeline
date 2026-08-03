@@ -48,7 +48,7 @@ Open `http://127.0.0.1:5000`.
 
 - [x] Automated tests
 - [x] Bandit Python security scan
-- [ ] Semgrep static application security testing
+- [x] Semgrep static application security testing
 - [ ] Gitleaks secret detection
 - [ ] Dependency vulnerability scanning
 - [ ] Trivy container image scanning
